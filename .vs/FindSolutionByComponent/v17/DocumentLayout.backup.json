@@ -1,0 +1,94 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LinkDev\\NewTools\\FindSolutionByComponent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D259E14E-9D0A-4620-B6A0-BB9B34EC426E}|FindSolutionByComponent\\FindSolutionByComponent.csproj|d:\\linkdev\\newtools\\findsolutionbycomponent\\findsolutionbycomponent\\findsolutionbycomponentplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D259E14E-9D0A-4620-B6A0-BB9B34EC426E}|FindSolutionByComponent\\FindSolutionByComponent.csproj|solutionrelative:findsolutionbycomponent\\findsolutionbycomponentplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D259E14E-9D0A-4620-B6A0-BB9B34EC426E}|FindSolutionByComponent\\FindSolutionByComponent.csproj|d:\\linkdev\\newtools\\findsolutionbycomponent\\findsolutionbycomponent\\myplugincontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D259E14E-9D0A-4620-B6A0-BB9B34EC426E}|FindSolutionByComponent\\FindSolutionByComponent.csproj|solutionrelative:findsolutionbycomponent\\myplugincontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D259E14E-9D0A-4620-B6A0-BB9B34EC426E}|FindSolutionByComponent\\FindSolutionByComponent.csproj|d:\\linkdev\\newtools\\findsolutionbycomponent\\findsolutionbycomponent\\myplugincontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D259E14E-9D0A-4620-B6A0-BB9B34EC426E}|FindSolutionByComponent\\FindSolutionByComponent.csproj|solutionrelative:findsolutionbycomponent\\myplugincontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FindSolutionByComponentPlugin.cs",
+              "DocumentMoniker": "D:\\LinkDev\\NewTools\\FindSolutionByComponent\\FindSolutionByComponent\\FindSolutionByComponentPlugin.cs",
+              "RelativeDocumentMoniker": "FindSolutionByComponent\\FindSolutionByComponentPlugin.cs",
+              "ToolTip": "D:\\LinkDev\\NewTools\\FindSolutionByComponent\\FindSolutionByComponent\\FindSolutionByComponentPlugin.cs*",
+              "RelativeToolTip": "FindSolutionByComponent\\FindSolutionByComponentPlugin.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:31:07.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyPluginControl.cs",
+              "DocumentMoniker": "D:\\LinkDev\\NewTools\\FindSolutionByComponent\\FindSolutionByComponent\\MyPluginControl.cs",
+              "RelativeDocumentMoniker": "FindSolutionByComponent\\MyPluginControl.cs",
+              "ToolTip": "D:\\LinkDev\\NewTools\\FindSolutionByComponent\\FindSolutionByComponent\\MyPluginControl.cs",
+              "RelativeToolTip": "FindSolutionByComponent\\MyPluginControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:50:52.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyPluginControl.cs [Design]",
+              "DocumentMoniker": "D:\\LinkDev\\NewTools\\FindSolutionByComponent\\FindSolutionByComponent\\MyPluginControl.cs",
+              "RelativeDocumentMoniker": "FindSolutionByComponent\\MyPluginControl.cs",
+              "ToolTip": "D:\\LinkDev\\NewTools\\FindSolutionByComponent\\FindSolutionByComponent\\MyPluginControl.cs [Design]",
+              "RelativeToolTip": "FindSolutionByComponent\\MyPluginControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T22:45:16.651Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e78e0cf7-2e4e-48a7-bf7f-a94d9330a3be}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{80c411e8-fd5e-4b16-914b-0d9d84172cc1}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
